@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portaria | União Cultural XV de Março</title>
+    <meta name="description" content="Painel da portaria para visualizar, confirmar e remover reservas de quiosques.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header page-header" data-header>
+      <div class="topbar" aria-label="Informações rápidas">
+        <p>Terça a domingo, 08h às 16h</p>
+        <a href="tel:+551136010388">(11) 3601-0388</a>
+        <a href="https://wa.me/5511993125934" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <nav class="navbar" aria-label="Navegação principal">
+        <a class="brand" href="index.html#inicio" aria-label="União Cultural XV de Março">
+          <img src="assets/images/enhanced/logo-xv-header-enhanced.png" alt="Logo União Cultural XV de Março" width="160" height="149">
+          <span><strong>XV de Março</strong><small>Clube de Campo</small></span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-menu" data-menu-button>
+          <span></span><span></span><span></span><span class="sr-only">Abrir menu</span>
+        </button>
+        <div class="menu" id="primary-menu" data-menu>
+          <a href="index.html#clube">Clube</a>
+          <a href="clube.html#estrutura">Estrutura</a>
+          <a href="associados.html#boleto">Associados</a>
+          <a href="clube.html#esportes">Esportes</a>
+          <a href="eventos-noticias.html#eventos">Eventos</a>
+          <a href="index.html#contato">Contato</a>
+          <a href="portaria.html">Portaria</a>
+          <a class="nav-cta" href="associados.html#boleto">2ª via de boleto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero">
+        <p class="eyebrow">Painel operacional</p>
+        <h1>Portaria de reservas</h1>
+        <p>Visualize reservas ativas, confirme a chegada do sócio, marque convidados presentes e exclua reservas em caso de não comparecimento.</p>
+        <a class="back-link" href="index.html">Voltar para a página inicial</a>
+      </section>
+
+      <section class="section gate-login" data-gate-login>
+        <div class="gate-login-card">
+          <p class="eyebrow">Acesso restrito</p>
+          <h2>Digite a senha de acesso</h2>
+          <form class="local-form" data-gate-login-form>
+            <label class="field">Senha
+              <input type="password" name="gatePassword" autocomplete="current-password" required>
+            </label>
+            <button class="button button-primary" type="submit">Acessar</button>
+            <p class="gate-login-error" data-gate-login-error hidden>Senha incorreta. Tente novamente.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section gate-panel" data-gate-app hidden>
+        <div class="gate-toolbar">
+          <div class="reservation-status" data-gate-status>
+            <strong>Status da janela</strong>
+            <span>Carregando reservas...</span>
+          </div>
+          <div class="gate-actions">
+            <button class="button button-secondary" type="button" data-gate-refresh>Atualizar</button>
+            <button class="button button-danger" type="button" data-gate-logout>Sair</button>
+          </div>
+        </div>
+
+        <div class="gate-stats" aria-label="Resumo da portaria">
+          <article>
+            <span>Reservas</span>
+            <strong data-gate-total>0</strong>
+          </article>
+          <article>
+            <span>Sócios confirmados</span>
+            <strong data-gate-members>0</strong>
+          </article>
+          <article>
+            <span>Convidados presentes</span>
+            <strong data-gate-guests>0</strong>
+          </article>
+          <article>
+            <span>Quiosques ocupados</span>
+            <strong data-gate-kiosks>0</strong>
+          </article>
+        </div>
+
+        <div class="gate-list" data-gate-list></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <img src="assets/images/enhanced/logo-xv-main-enhanced.png" alt="Logo União Cultural XV de Março" width="140" height="79">
+        <p>União Cultural XV de Março</p>
+      </div>
+      <p>Copyright &copy; 2026 União Cultural XV de Março</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

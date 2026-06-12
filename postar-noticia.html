@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Publicar notícia | União Cultural XV de Março</title>
+    <meta name="description" content="Painel administrativo para publicar comunicados no site do Clube de Campo XV de Março.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header page-header" data-header>
+      <div class="topbar" aria-label="Informações rápidas">
+        <p>Terça a domingo, 08h às 16h</p>
+        <a href="tel:+551136010388">(11) 3601-0388</a>
+        <a href="https://wa.me/5511993125934" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+      <nav class="navbar" aria-label="Navegação principal">
+        <a class="brand" href="index.html#inicio" aria-label="União Cultural XV de Março">
+          <img src="assets/images/enhanced/logo-xv-header-enhanced.png" alt="Logo União Cultural XV de Março" width="160" height="149">
+          <span><strong>XV de Março</strong><small>Clube de Campo</small></span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="primary-menu" data-menu-button>
+          <span></span><span></span><span></span><span class="sr-only">Abrir menu</span>
+        </button>
+        <div class="menu" id="primary-menu" data-menu>
+          <a href="index.html#clube">Clube</a>
+          <a href="clube.html#estrutura">Estrutura</a>
+          <a href="associados.html#boleto">Associados</a>
+          <a href="clube.html#esportes">Esportes</a>
+          <a href="eventos-noticias.html#eventos">Eventos</a>
+          <a href="index.html#contato">Contato</a>
+          <a href="portaria.html">Portaria</a>
+          <a class="nav-cta" href="associados.html#boleto">2ª via de boleto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero">
+        <p class="eyebrow">Administração</p>
+        <h1>Publicar comunicado</h1>
+        <p>Cadastre o título e o texto que aparecerão na área de eventos.</p>
+        <a class="back-link" href="portaria.html">Voltar para a portaria</a>
+      </section>
+
+      <section class="section gate-login" data-news-admin-locked>
+        <div class="gate-login-card">
+          <p class="eyebrow">Acesso restrito</p>
+          <h2>Entre pela portaria</h2>
+          <p>Use a senha de notícias na tela da portaria para liberar esta página.</p>
+          <a class="button button-primary" href="portaria.html">Acessar portaria</a>
+        </div>
+      </section>
+
+      <section class="section news-admin" data-news-admin-app hidden>
+        <form class="local-form news-form" data-news-form>
+          <label class="field">Título da notícia
+            <input type="text" name="newsTitle" autocomplete="off" maxlength="120" required>
+          </label>
+          <label class="field">Corpo do texto
+            <textarea name="newsBody" rows="8" required></textarea>
+          </label>
+          <div class="news-actions">
+            <button class="button button-primary" type="submit" data-news-submit>Publicar notícia</button>
+            <button class="button button-secondary" type="button" data-news-cancel-edit hidden>Cancelar edição</button>
+            <a class="button button-secondary" href="eventos-noticias.html#comunicado">Ver comunicados</a>
+            <button class="button button-danger" type="button" data-news-admin-logout>Sair</button>
+          </div>
+          <p class="local-note" data-news-feedback hidden>Notícia publicada.</p>
+        </form>
+
+        <div class="news-list news-admin-list" data-news-admin-list></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <img src="assets/images/enhanced/logo-xv-main-enhanced.png" alt="Logo União Cultural XV de Março" width="140" height="79">
+        <p>União Cultural XV de Março</p>
+      </div>
+      <p>Copyright &copy; 2026 União Cultural XV de Março</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
